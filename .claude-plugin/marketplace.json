@@ -1,0 +1,16 @@
+{
+  "name": "infron",
+  "owner": {
+    "name": "InfronAI"
+  },
+  "plugins": [
+    {
+      "name": "infron",
+      "source": "./plugins/infron",
+      "description": "Integrate Infron text, media and search APIs, choose models, configure routing and recover asynchronous jobs."
+    }
+  ],
+  "metadata": {
+    "description": "Official Infron integration skills for Claude Code."
+  }
+}
